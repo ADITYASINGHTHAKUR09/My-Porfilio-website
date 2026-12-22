@@ -3,120 +3,662 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Aditya Thakur — Generative AI Engineer and MSc Artificial Intelligence student in London.">
-  <title>Aditya Thakur — AI Engineer</title>
+  <meta name="description" content="Aditya Thakur — Generative AI Engineer, MSc Artificial Intelligence student at University of East London, specializing in LLMs, RAG, Agentic Workflows, ML and Data Analytics.">
+  <meta name="author" content="Aditya Thakur">
+  <meta property="og:title" content="Aditya Thakur — Generative AI Engineer">
+  <meta property="og:description" content="Portfolio of Aditya Thakur — LLMs, RAG, Agentic Workflows, peer-reviewed AI/Web3 research, certifications and projects.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://adityasinghthakur09.github.io/My-Porfilio-website/">
+  <title>Aditya Thakur — Generative AI Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=202611221657">
+  <link rel="stylesheet" href="styles.css?v=20261222">
 </head>
 <body>
   <div class="noise" aria-hidden="true"></div>
+
   <header class="header">
     <a class="logo" href="#home" aria-label="Aditya Thakur home"><span>AT</span><i>.</i></a>
-    <button class="menu-button" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
-    <nav class="nav" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a>
-      <a href="#skills">Skills</a><a href="#education">Education</a>
+    <button class="menu-button" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" id="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
       <a class="nav-contact" href="#contact">Let's talk <b>↗</b></a>
     </nav>
   </header>
 
   <main>
+    <!-- HERO -->
     <section class="hero section-wrap" id="home">
       <div class="hero-content reveal">
-        <div class="availability"><span class="pulse"></span> LONDON, UK <span>/</span> OPEN TO CONNECTIONS</div>
-        <p class="kicker">GENERATIVE AI ENGINEER <span>·</span> MSc ARTIFICIAL INTELLIGENCE</p>
+        <div class="availability">
+          <span class="pulse"></span> LONDON, UK <span>/</span> OPEN TO GRADUATE AI &amp; ML ROLES
+        </div>
+        <p class="kicker">GENERATIVE AI ENGINEER <span>·</span> MSc AI @ UEL <span>·</span> EX-CONSOLE.SUCCESS</p>
         <h1>Building what's<br>next with <span class="gradient-text">AI<span class="period">.</span></span></h1>
-        <p class="hero-summary">I'm <strong>Aditya Thakur</strong> — a Computer Science graduate exploring generative AI, intelligent applications and data-driven problem solving.</p>
+        <p class="hero-summary">
+          I'm <strong>Aditya Thakur</strong> — a Generative AI Engineer and MSc Artificial Intelligence candidate at the University of East London, building production LLM systems, RAG pipelines, agentic workflows (LangChain, LangGraph, n8n), and data-driven applications.
+        </p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="#projects">Explore my work <span>↗</span></a>
-          <a class="btn btn-quiet" href="mailto:adityathakuruk2026@gmail.com">Get in touch <span>↗</span></a>
+          <a class="btn btn-quiet" href="#contact">Get in touch <span>↗</span></a>
         </div>
         <div class="hero-links">
-          <a href="https://www.linkedin.com/in/aditya-thakur-a29480273/" target="_blank" rel="noreferrer">LINKEDIN <span>↗</span></a>
+          <a href="https://www.linkedin.com/in/aditya-thakur-ai" target="_blank" rel="noreferrer">LINKEDIN <span>↗</span></a>
+          <a href="https://github.com/adityasinghthakur09" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
           <a href="mailto:adityathakuruk2026@gmail.com">EMAIL <span>↗</span></a>
         </div>
+
+        <div class="hero-stats" aria-label="Key career highlights">
+          <div class="stat-item">
+            <strong>2</strong>
+            <span>Peer-Reviewed Papers</span>
+          </div>
+          <div class="stat-item">
+            <strong>1</strong>
+            <span>GoI Copyright &amp; Patent App</span>
+          </div>
+          <div class="stat-item">
+            <strong>33</strong>
+            <span>Licenses &amp; Certifications</span>
+          </div>
+          <div class="stat-item">
+            <strong>40%</strong>
+            <span>Review Effort Reduced</span>
+          </div>
+        </div>
       </div>
-      <div class="hero-visual reveal" aria-label="Abstract AI-inspired visual">
+
+      <div class="hero-visual reveal" aria-label="Portrait of Aditya Thakur">
         <div class="visual-grid"></div>
-        <div class="visual-ring ring-a"></div><div class="visual-ring ring-b"></div>
+        <div class="visual-ring ring-a"></div>
+        <div class="visual-ring ring-b"></div>
         <figure class="portrait-frame">
-          <img src="assets/aditya-thakur.jpg?v=202611221657" alt="Aditya Thakur" width="240" height="300">
-          <figcaption><span>ADITYA THAKUR</span><small>AI · DATA · INNOVATION</small></figcaption>
+          <img src="assets/aditya-thakur.jpg?v=20261222" alt="Aditya Thakur" width="270" height="390">
+          <figcaption>
+            <span>ADITYA THAKUR</span>
+            <small>GEN AI · RAG · AGENTIC SYSTEMS</small>
+          </figcaption>
         </figure>
-        <div class="orbit-node node-one"></div><div class="orbit-node node-two"></div><div class="orbit-node node-three"></div>
+        <div class="orbit-node node-one"></div>
+        <div class="orbit-node node-two"></div>
+        <div class="orbit-node node-three"></div>
       </div>
     </section>
 
+    <!-- 01 / ABOUT -->
     <section class="section-wrap section" id="about">
       <div class="section-top reveal"><span>01 / ABOUT</span><i></i><small>A LITTLE CONTEXT</small></div>
       <div class="about-layout">
         <h2 class="section-title reveal">Curious mind.<br><span>Practical builder.</span></h2>
         <div class="about-text reveal">
-          <p class="large-copy">I’m interested in making complex technology feel useful, accessible and dependable.</p>
-          <p>My background is in Computer Science, with experience across generative AI project work and business intelligence. I’m currently pursuing an MSc in Artificial Intelligence at the University of East London.</p>
-          <p>I enjoy learning by building: exploring language models, working with data, and turning ideas into tools that solve clearly defined problems.</p>
+          <p class="large-copy">I turn complex AI research into reliable, measurable systems that solve real operational problems.</p>
+          <p>I hold a BTech in Computer Science Engineering (Minor in Biomedical Instrumentation) from Ajeenkya D. Y. Patil University and am pursuing an MSc in Artificial Intelligence at the University of East London (2026–2027), focusing on Intelligent Systems, Machine Learning, Big Data Analytics, and applied RAG architectures.</p>
+          <p>Across industry internships at <strong>console.success</strong> and <strong>Cognifyz Technologies</strong>, I have built end-to-end Retrieval-Augmented Generation (RAG) pipelines, LLM orchestration workflows, and Python anomaly-detection tools that cut manual review effort by 40%. Beyond shipping code, I have co-authored two peer-reviewed papers (ICSICE-2026 &amp; Springer LNNS ICT4SD 2026), hold a Government of India registered copyright, and co-invented a published Indian patent application.</p>
+        </div>
+      </div>
+
+      <div class="quick-facts reveal">
+        <div class="fact-card">
+          <small>LOCATION</small>
+          <strong>London Area, UK</strong>
+          <span>On-site · Hybrid · Remote</span>
+        </div>
+        <div class="fact-card">
+          <small>CORE FOCUS</small>
+          <strong>LLMs &amp; Agentic AI</strong>
+          <span>LangChain · LangGraph · n8n</span>
+        </div>
+        <div class="fact-card">
+          <small>LANGUAGES</small>
+          <strong>English &amp; Hindi</strong>
+          <span>Full professional · Native</span>
+        </div>
+        <div class="fact-card">
+          <small>TEST SCORE</small>
+          <strong>Duolingo English Test</strong>
+          <span>120 / 160 (CEFR B2/C1 · Aug 2026)</span>
         </div>
       </div>
     </section>
 
-    <section class="section-wrap section" id="experience">
+    <!-- 02 / EXPERIENCE -->
+    <section class="section-wrap section alt-section" id="experience">
       <div class="section-top reveal"><span>02 / EXPERIENCE</span><i></i><small>WHAT I'VE WORKED ON</small></div>
       <h2 class="section-title reveal">Experience that<br><span>moves ideas forward.</span></h2>
       <div class="experience-list">
-        <article class="experience-item reveal"><div class="exp-date">JAN 2026 — JUL 2026</div><div><small>GENERATIVE AI</small><h3>Generative AI Engineer</h3><p class="company">Console.success</p><p>Contributed to generative AI project tasks, organised information and used digital tools to support project activities.</p></div><b>01</b></article>
-        <article class="experience-item reveal"><div class="exp-date">DEC 2025 — FEB 2026</div><div><small>DATA &amp; ANALYTICS</small><h3>Power BI Intern</h3><p class="company">Cognifyz Technologies</p><p>Implemented Python anomaly detection, designed Tableau dashboards and used SQL and Power BI to improve reporting speed and consistency.</p></div><b>02</b></article>
+        <article class="experience-item reveal">
+          <div class="exp-date">JAN 2026 — JUL 2026<br><span>7 MOS · REMOTE</span></div>
+          <div>
+            <small>GENERATIVE AI · INTERNSHIP</small>
+            <h3>Generative AI Intern</h3>
+            <p class="company">console.success</p>
+            <ul class="exp-bullets">
+              <li>Supported end-to-end development of AI-powered applications combining machine learning and Generative AI workflows.</li>
+              <li>Designed and deployed an <strong>Intelligent Retrieval-Augmented Generation (RAG) System</strong> as a major industry capstone using LLM orchestration, LangChain, and vector database integration.</li>
+              <li>Contributed to LLM experimentation, prompt engineering, testing, evaluation, NLP pipelines, and REST API integrations.</li>
+            </ul>
+            <div class="exp-meta">
+              <span>Ref: CS/COMP/2026/WIN/COHORT-260111</span>
+              <span>LangChain</span>
+              <span>RAG</span>
+              <span>LLMs</span>
+              <span>NLP</span>
+            </div>
+          </div>
+          <b>01</b>
+        </article>
+
+        <article class="experience-item reveal">
+          <div class="exp-date">DEC 2025 — FEB 2026<br><span>3 MOS · REMOTE</span></div>
+          <div>
+            <small>DATA &amp; ANALYTICS · INTERNSHIP</small>
+            <h3>Power BI Intern</h3>
+            <p class="company">Cognifyz Technologies</p>
+            <ul class="exp-bullets">
+              <li>Reduced manual review effort by <strong>40%</strong> by developing an automated Python-based anomaly detection solution.</li>
+              <li>Designed interactive Tableau dashboards for clear stakeholder reporting and operational visibility.</li>
+              <li>Automated SQL and Power BI reporting workflows using Pandas and NumPy to improve speed and data consistency.</li>
+            </ul>
+            <div class="exp-meta">
+              <span>Python</span>
+              <span>Power BI</span>
+              <span>Tableau</span>
+              <span>SQL</span>
+              <span>Pandas</span>
+            </div>
+          </div>
+          <b>02</b>
+        </article>
       </div>
     </section>
 
+    <!-- 03 / PROJECTS -->
     <section class="section-wrap section projects-section" id="projects">
-      <div class="section-top reveal"><span>03 / PROJECTS</span><i></i><small>EXPLORATIONS &amp; BUILDS</small></div>
-      <div class="projects-heading"><h2 class="section-title reveal">Ideas, meet<br><span>implementation.</span></h2></div>
-      <div class="project-grid">
-        <article class="project-card reveal"><div class="project-art"><b>RAG</b><small>PDF → RETRIEVE → GENERATE</small></div><div class="project-info"><h3>RAG PDF Chatbot</h3><p>Document question answering using retrieval-augmented generation to ground responses in supplied PDF content.</p><div class="tags"><span>LangChain</span><span>Vector Search</span><span>RAG</span></div></div></article>
-        <article class="project-card reveal"><div class="project-art code-art"><b>&lt;/&gt;</b><small>ANALYZE → REVIEW → IMPROVE</small></div><div class="project-info"><h3>AI Code Reviewer</h3><p>An AI-assisted code review concept providing developer-focused feedback through language-model APIs.</p><div class="tags"><span>OpenAI</span><span>Gemini</span><span>LLMs</span></div></div></article>
-        <article class="project-card reveal"><div class="project-art flow-art"><b>DATA<br>→<br>ACTION</b><small>INPUT → ANALYZE → PLAN</small></div><div class="project-info"><h3>AI Inventory &amp; Demand Planning</h3><p>An agent-workflow project exploring inventory analysis and demand planning through data processing and AI assistance.</p><div class="tags"><span>n8n</span><span>CSV Data</span><span>AI Agents</span></div></div></article>
+      <div class="section-top reveal"><span>03 / PROJECTS</span><i></i><small>EXPLORATIONS &amp; PRODUCTION BUILDS</small></div>
+      <div class="projects-header reveal">
+        <h2 class="section-title">Ideas, meet<br><span>implementation.</span></h2>
+        <div class="filter-bar" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true">All (6)</button>
+          <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI &amp; Agents</button>
+          <button class="filter-btn" type="button" data-filter="research" aria-pressed="false">Research &amp; Web3</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">Web &amp; Automation</button>
+        </div>
+      </div>
+
+      <div class="project-grid" id="project-grid">
+        <article class="project-card reveal" data-category="ai">
+          <div class="project-art hotel-art">
+            <span class="badge">FEATURED</span>
+            <b>MULTI<br>AGENT</b>
+            <small>XGBOOST → DISTILBERT → OR-TOOLS</small>
+          </div>
+          <div class="project-info">
+            <h3>SmartHotel AI (HotelStay AI)</h3>
+            <p>End-to-end multi-agent hospitality platform orchestrated with LangGraph &amp; n8n. Pairs XGBoost demand forecasting (R² 0.79, MAE 5.07), DistilBERT sentiment scoring, and Google OR-Tools shift optimization saving £500/shift with 0 constraint violations and a human-in-the-loop audit console.</p>
+            <div class="tags">
+              <span>FastAPI</span><span>LangGraph</span><span>XGBoost</span><span>DistilBERT</span><span>OR-Tools</span><span>PostgreSQL</span><span>n8n</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai">
+          <div class="project-art">
+            <span class="badge">CAPSTONE</span>
+            <b>RAG</b>
+            <small>PDF → EMBED → RETRIEVE → GENERATE</small>
+          </div>
+          <div class="project-info">
+            <h3>Intelligent RAG System &amp; PDF Chatbot</h3>
+            <p>Industry capstone built at console.success: retrieval-augmented generation pipeline for grounded document Q&amp;A using LangChain, LLM orchestration, prompt evaluation, and vector database search over supplied PDF corpora.</p>
+            <div class="tags">
+              <span>LangChain</span><span>Vector DB</span><span>RAG</span><span>LLMs</span><span>Python</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai">
+          <div class="project-art code-art">
+            <b>&lt;/&gt;</b>
+            <small>ANALYZE → REVIEW → IMPROVE</small>
+          </div>
+          <div class="project-info">
+            <h3>AI Code Reviewer</h3>
+            <p>AI-assisted code review workflow providing developer-focused feedback, potential bug detection, and refactoring suggestions by orchestrating OpenAI and Gemini large language model APIs.</p>
+            <div class="tags">
+              <span>OpenAI</span><span>Gemini</span><span>LLMs</span><span>Prompt Engineering</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="research">
+          <div class="project-art web3-art">
+            <span class="badge">ICSICE-2026</span>
+            <b>DeFi<br>X</b>
+            <small>VERIFY → INDEX → TOKENIZE</small>
+          </div>
+          <div class="project-info">
+            <h3>DeFiAssetsX</h3>
+            <p>Unified Web3 platform for multi-asset management, tokenization, and decentralized verification. Achieved 97.6% accuracy via a two-stage hybrid pipeline, 64% storage reduction with selective B-tree indexing, 12 ms latency, and 640 TPS at 500 concurrent users.</p>
+            <div class="tags">
+              <span>Next.js</span><span>Supabase</span><span>Ethers.js</span><span>Web3</span><span>Indexing</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="research">
+          <div class="project-art data-art">
+            <span class="badge">SPRINGER LNNS</span>
+            <b>FARE<br>OPT</b>
+            <small>API → ANALYZE → OPTIMIZE</small>
+          </div>
+          <div class="project-info">
+            <h3>Sustainable Ride-Booking Fare Analysis</h3>
+            <p>Real-time ride-hailing comparison and fare optimization platform across Pune, Mumbai, and Bangalore datasets (Uber/Ola APIs). Published at ICT4SD 2026 (Springer LNNS) and protected under GoI Copyright LD-20260186376.</p>
+            <div class="tags">
+              <span>React.js</span><span>Flask</span><span>MongoDB</span><span>Firebase</span><span>Power BI</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="web">
+          <div class="project-art flow-art">
+            <span class="badge">PRODUCTION</span>
+            <b>WEB<br>UI</b>
+            <small>FILTER → EXPLORE → ENQUIRE</small>
+          </div>
+          <div class="project-info">
+            <h3>Aastha Girls Hostel — Web Platform</h3>
+            <p>Fast, mobile-first single-page site engineered with zero build overhead. Includes interactive room filters, stay-duration tariff toggle, auto-highlighted weekly mess menu, lightbox gallery, SEO/JSON-LD Hostel schema, and 1-click WhatsApp enquiry flow.</p>
+            <div class="tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>JSON-LD SEO</span><span>WhatsApp Flow</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="more-builds reveal">
+        <div class="more-builds-head">
+          <small>MORE BUILDS, HARDWARE &amp; OPEN SOURCE</small>
+          <a href="https://github.com/adityasinghthakur09?tab=repositories" target="_blank" rel="noreferrer">View all on GitHub ↗</a>
+        </div>
+        <div class="mini-grid">
+          <a class="mini-card" href="https://github.com/adityasinghthakur09/rajputana-maharashtra" target="_blank" rel="noreferrer">
+            <strong>Rajputana Maharashtra <span>↗</span></strong>
+            <p>Community web platform built in JavaScript (updated Dec 2026).</p>
+          </a>
+          <div class="mini-card">
+            <strong>AI Inventory &amp; Demand Planning</strong>
+            <p>Automated n8n agent workflow analyzing CSV demand data for planning recommendations.</p>
+          </div>
+          <div class="mini-card">
+            <strong>CozmoClench Pick-and-Place Bot</strong>
+            <p>Team-built robotics bot developed for IIT Bombay Techfest 2023 (Dec 2023).</p>
+          </div>
+        </div>
       </div>
     </section>
 
+    <!-- 04 / RESEARCH, IP & RECOGNITION -->
+    <section class="section-wrap section" id="research">
+      <div class="section-top reveal"><span>04 / RESEARCH &amp; IP</span><i></i><small>PUBLICATIONS, PATENTS &amp; COPYRIGHT</small></div>
+      <h2 class="section-title reveal">Peer-reviewed work &amp;<br><span>registered innovation.</span></h2>
+
+      <div class="research-grid">
+        <div class="research-col reveal">
+          <h3 class="sub-heading">PUBLICATIONS <span>02</span></h3>
+
+          <article class="pub-card">
+            <div class="pub-meta"><span>ICSICE-2026</span><span>APR 2026</span></div>
+            <h4>DeFiAssetsX: A Unified Web3 Platform for Multi-Asset Management, Tokenization, and Decentralized Verification</h4>
+            <p>4th International Conference on Sustainability Innovation in Computing and Engineering. Demonstrates a two-stage hybrid verification pipeline (97.6% accuracy) and selective B-tree indexing (64% storage reduction, 12 ms latency, 640 TPS).</p>
+            <small class="cred-id">Cert. No. ICSEC2618171</small>
+          </article>
+
+          <article class="pub-card">
+            <div class="pub-meta"><span>ICT4SD 2026 · SPRINGER LNNS</span><span>MAR 2026</span></div>
+            <h4>The Ride booking Sustainable fare Analysis</h4>
+            <p>Published in Springer Lecture Notes in Networks and Systems (LNNS). Evaluates real-time ride-hailing fare comparison and sustainability optimization across Pune, Mumbai, and Bangalore datasets.</p>
+            <small class="cred-id">Linked GoI Copyright LD-20260186376</small>
+          </article>
+        </div>
+
+        <div class="research-col reveal">
+          <h3 class="sub-heading">INTELLECTUAL PROPERTY &amp; HONORS <span>04</span></h3>
+
+          <article class="ip-item">
+            <b>COPYRIGHT</b>
+            <div>
+              <h4>The Ride booking Sustainable fare Analysis</h4>
+              <p>Copyright Office, Government of India · May 2026</p>
+              <small class="cred-id">Cert. No. LD-20260186376 · App. No. LD-46003/2025-CO</small>
+            </div>
+          </article>
+
+          <article class="ip-item">
+            <b>PATENT APP</b>
+            <div>
+              <h4>Published Indian Patent Application (Co-Inventor)</h4>
+              <p>Indian Patent Office · BTech research filing</p>
+              <small class="cred-id">Application No. 202621040374 A</small>
+            </div>
+          </article>
+
+          <article class="ip-item">
+            <b>PRESENTATION</b>
+            <div>
+              <h4>Research Paper Presentation Certificates</h4>
+              <p>Presented at ICSICE-2026 &amp; ICT4SD 2026 (Springer LNNS)</p>
+              <small class="cred-id">ICSICE Cert. ICSEC2618171</small>
+            </div>
+          </article>
+
+          <article class="ip-item">
+            <b>ENDORSED</b>
+            <div>
+              <h4>LinkedIn Professional Recommendation</h4>
+              <p>Peer recommendation received · Dec 2026</p>
+              <small class="cred-id">Verified on linkedin.com/in/aditya-thakur-ai</small>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / CERTIFICATIONS -->
+    <section class="section-wrap section alt-section" id="certifications">
+      <div class="section-top reveal"><span>05 / CERTIFICATIONS</span><i></i><small>33 VERIFIED CREDENTIALS</small></div>
+      <div class="cert-header reveal">
+        <h2 class="section-title">Validated skills &amp;<br><span>continuous learning.</span></h2>
+        <p class="cert-intro">Selected highlights from 33 licenses and certifications spanning Oracle Cloud, AWS, Anthropic, Google, LinkedIn Learning, BCG X, and Deloitte.</p>
+      </div>
+
+      <div class="cert-featured-grid">
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">ORACLE</span><span class="cert-date">NOV 2025 — 2027</span></div>
+          <h3>OCI 2025 Certified Foundations Associate</h3>
+          <p>Cloud infrastructure, core services, identity, and cloud security foundations.</p>
+          <small class="cred-id">ID: 103163715OCI25FNDCFA</small>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">AWS</span><span class="cert-date">JAN 2026</span></div>
+          <h3>AWS re/Start Graduate</h3>
+          <p>Hands-on cloud fundamentals covering Linux, networking, security, databases, and AWS core services.</p>
+          <small class="cred-id">Amazon Web Services</small>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">CONSOLE.SUCCESS</span><span class="cert-date">JAN — JUL 2026</span></div>
+          <h3>Generative AI Internship Completion</h3>
+          <p>Completed major industry capstone building and deploying an Intelligent RAG System with LangChain &amp; vector DBs.</p>
+          <small class="cred-id">Ref: CS/COMP/2026/WIN/COHORT-260111</small>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">GOOGLE</span><span class="cert-date">MAR 2026</span></div>
+          <h3>Google Prompting Essentials Specialization</h3>
+          <p>Structured prompting frameworks for analysis, reasoning, workflows, and generative AI productivity.</p>
+          <small class="cred-id">ID: G4ES73EDWU3V</small>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">LINKEDIN LEARNING</span><span class="cert-date">OCT 2026</span></div>
+          <h3>Building Agentic AI Systems</h3>
+          <p>Paired with <em>Agentic AI Fundamentals: Architectures, Frameworks, and Applications</em>.</p>
+          <small class="cred-id">2 Agentic AI Credentials</small>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">BCG X</span><span class="cert-date">NOV 2026</span></div>
+          <h3>Data Science Job Simulation</h3>
+          <p>End-to-end exploratory analysis, feature engineering, predictive modeling, and executive recommendations.</p>
+          <small class="cred-id">ID: 6aea073425629ad9eb66778d</small>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">GOOGLE</span><span class="cert-date">SPECIALIZATION</span></div>
+          <h3>Google Data Analytics &amp; BI Foundations</h3>
+          <p>Full professional analytics track covering SQL, R/Python, cleaning, visualization, and BI reporting.</p>
+          <small class="cred-id">ID: MIVBF1PDRO61 · XXPMSBLXJ1FG</small>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">ANTHROPIC</span><span class="cert-date">2026</span></div>
+          <h3>Claude Platform &amp; Claude Code Series (4)</h3>
+          <p>Claude 101, Claude Code 101, Claude Platform 101, and Introduction to Claude Cowork.</p>
+          <small class="cred-id">4 Anthropic Certificates</small>
+        </article>
+
+        <article class="cert-card reveal">
+          <div class="cert-top"><span class="issuer">GEEKSFORGEEKS</span><span class="cert-date">DEC 2026</span></div>
+          <h3>Build with Codex</h3>
+          <p>AI-assisted engineering workflows, legacy codebase debugging, and agentic development practices.</p>
+          <small class="cred-id">Also: Deloitte Australia (Forage)</small>
+        </article>
+      </div>
+
+      <div class="cert-expand-wrap reveal">
+        <button class="btn btn-quiet cert-toggle" id="cert-toggle" type="button" aria-expanded="false" aria-controls="all-certs-panel">
+          View all 33 certifications <span>↓</span>
+        </button>
+
+        <div class="all-certs-panel" id="all-certs-panel" hidden>
+          <div class="cert-group">
+            <h4>Google (12)</h4>
+            <ul>
+              <li><span>Google Prompting Essentials Specialization</span><small>Mar 2026 · G4ES73EDWU3V</small></li>
+              <li><span>Foundations of Business Intelligence</span><small>XXPMSBLXJ1FG</small></li>
+              <li><span>Google Data Analytics Certificate</span><small>MIVBF1PDRO61</small></li>
+              <li><span>Accelerate Your Job Search with AI</span><small>0OA2Q3OGPXRN</small></li>
+              <li><span>Google Data Analytics Capstone: Complete a Case Study</span><small>MFAYQ7B24Y22</small></li>
+              <li><span>Introduction to Data Analysis Using Python</span><small>LSM3HT6JG1J2</small></li>
+              <li><span>Share Data Through the Art of Visualization</span><small>0E74B4TWFDFP</small></li>
+              <li><span>Analyze Data to Answer Questions</span><small>HA59BLWTX29D</small></li>
+              <li><span>Process Data from Dirty to Clean</span><small>129NDHKTVFFX</small></li>
+              <li><span>Prepare Data for Exploration</span><small>4LL1AOQN0JCG</small></li>
+              <li><span>Ask Questions to Make Data-Driven Decisions</span><small>1GU1BW5BFHRM</small></li>
+              <li><span>Foundations: Data, Data, Everywhere</span><small>43HJSXHP7QO3</small></li>
+            </ul>
+          </div>
+
+          <div class="cert-group">
+            <h4>Anthropic (4)</h4>
+            <ul>
+              <li><span>Claude Platform 101</span><small>Anthropic</small></li>
+              <li><span>Certification of Claude Code 101</span><small>Anthropic</small></li>
+              <li><span>Introduction to Claude Cowork</span><small>Anthropic</small></li>
+              <li><span>Certificate for Claude 101</span><small>Anthropic</small></li>
+            </ul>
+          </div>
+
+          <div class="cert-group">
+            <h4>Cloud, Consulting &amp; Simulations (7)</h4>
+            <ul>
+              <li><span>Oracle Cloud Infrastructure 2025 Certified Foundations Associate</span><small>Nov 2025–2027 · 103163715OCI25FNDCFA</small></li>
+              <li><span>AWS re/Start Graduate</span><small>Jan 2026 · AWS</small></li>
+              <li><span>BCG X — Data Science Job Simulation</span><small>Nov 2026 · 6aea073425629ad9eb66778d</small></li>
+              <li><span>Deloitte Australia — Data Analytics Job Simulation</span><small>Feb 2026 · haW7nNTmwsqvqB7m6</small></li>
+              <li><span>Tata Group — Data Visualisation Job Simulation</span><small>Aug 2024 · Tata Group</small></li>
+              <li><span>Tata Group — Empowering Business with Effective Insights</span><small>Aug 2024 · bKavbMxDZ93xCCGre</small></li>
+              <li><span>AI Tools Workshop</span><small>Feb 2026 · Be10x</small></li>
+            </ul>
+          </div>
+
+          <div class="cert-group">
+            <h4>AI, Software &amp; Foundations (10)</h4>
+            <ul>
+              <li><span>Build with Codex</span><small>Dec 2026 · GeeksforGeeks</small></li>
+              <li><span>Building Agentic AI Systems</span><small>Oct 2026 · LinkedIn Learning</small></li>
+              <li><span>Agentic AI Fundamentals: Architectures, Frameworks, and Applications</span><small>Oct 2026 · LinkedIn Learning</small></li>
+              <li><span>Introduction to Career Skills in Data Analytics</span><small>Aug 2024 · LinkedIn Learning</small></li>
+              <li><span>ICSICE-2026 Research Presentation — DeFiAssetsX / ICT4SD 2026</span><small>Mar–Apr 2026 · Springer / Conf.</small></li>
+              <li><span>CS302: Software Engineering</span><small>Nov 2024 · Saylor · 0416532441AT</small></li>
+              <li><span>TCS iON Career Edge — Young Professional</span><small>Aug 2024 · 119854-26822569-1016</small></li>
+              <li><span>Operating Systems (OS)</span><small>Apr 2024 · MindLuster · 14375141293</small></li>
+              <li><span>Global Environmental Management</span><small>Apr 2023 · Coursera · ZB8MHN3QRK53</small></li>
+              <li><span>New Product Development for Small Businesses &amp; Start-Ups</span><small>Apr 2023 · Coursera · LCBH6T2FJNDH</small></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / SKILLS -->
     <section class="section-wrap section" id="skills">
-      <div class="section-top reveal"><span>04 / SKILLS</span><i></i><small>TOOLS &amp; STRENGTHS</small></div>
+      <div class="section-top reveal"><span>06 / SKILLS</span><i></i><small>TOOLS &amp; TECHNICAL STACK</small></div>
       <h2 class="section-title reveal">My technical<br><span>toolkit.</span></h2>
       <div class="skills-grid">
-        <article class="skill-card reveal"><b>01</b><div><h3>AI &amp; Machine Learning</h3><p>Generative AI · Machine Learning · NLP · API Integration</p></div></article>
-        <article class="skill-card reveal"><b>02</b><div><h3>Programming &amp; Data</h3><p>Python · SQL · MS Office</p></div></article>
-        <article class="skill-card reveal"><b>03</b><div><h3>Analytics &amp; Visualisation</h3><p>Power BI · Tableau · Data Visualisation · Anomaly Detection</p></div></article>
-        <article class="skill-card reveal"><b>04</b><div><h3>Professional Skills</h3><p>Teamwork · Communication · Time Management · Problem Solving</p></div></article>
+        <article class="skill-card reveal">
+          <b>01</b>
+          <div>
+            <h3>Generative AI &amp; Agentic Systems</h3>
+            <p>LLMs · RAG · LangChain · LangGraph · LlamaIndex · Prompt Engineering · AI Agents · Anthropic Claude · Conversational AI · AI Ethics &amp; Safety</p>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <b>02</b>
+          <div>
+            <h3>Machine Learning &amp; NLP</h3>
+            <p>Python · PyTorch · XGBoost · DistilBERT · Scikit-learn · NLP Pipelines · Google OR-Tools · Anomaly Detection</p>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <b>03</b>
+          <div>
+            <h3>Backend, Cloud &amp; Orchestration</h3>
+            <p>FastAPI · Docker · PostgreSQL · n8n · REST APIs · Oracle Cloud (OCI) · AWS Foundations · Cloud Security · Git</p>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <b>04</b>
+          <div>
+            <h3>Big Data &amp; Business Intelligence</h3>
+            <p>SQL · PySpark · Apache Spark · Pandas · NumPy · Matplotlib · Power BI · Tableau · Data Modeling · Visualisation</p>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <b>05</b>
+          <div>
+            <h3>Full-Stack &amp; Web3</h3>
+            <p>HTML5 · CSS3 · JavaScript · React / Next.js · Flask · Node.js · Supabase · MongoDB · Firebase · Ethers.js</p>
+          </div>
+        </article>
+        <article class="skill-card reveal">
+          <b>06</b>
+          <div>
+            <h3>Core CS &amp; Leadership</h3>
+            <p>DSA · OOP · DBMS · Operating Systems · Computer Networks · Agile / Scrum · Problem Solving · Communication · Teamwork</p>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="section-wrap section" id="education">
-      <div class="section-top reveal"><span>05 / EDUCATION</span><i></i><small>FOUNDATIONS &amp; NEXT STEPS</small></div>
+    <!-- 07 / EDUCATION & LEADERSHIP -->
+    <section class="section-wrap section alt-section" id="education">
+      <div class="section-top reveal"><span>07 / EDUCATION</span><i></i><small>FOUNDATIONS &amp; LEADERSHIP</small></div>
       <h2 class="section-title reveal">Always in<br><span>learning mode.</span></h2>
       <div class="education-list">
-        <article class="education-item reveal"><span>2026 — 2027</span><div><small>POSTGRADUATE</small><h3>MSc Artificial Intelligence</h3><p>University of East London</p></div><b>IN PROGRESS</b></article>
-        <article class="education-item reveal"><span>2022 — 2026</span><div><small>UNDERGRADUATE</small><h3>BTech Computer Science</h3><p>Ajeenkya D. Y. Patil University</p></div><b>COMPLETED</b></article>
+        <article class="education-item reveal">
+          <span>2026 — 2027</span>
+          <div>
+            <small>POSTGRADUATE · LONDON, UK</small>
+            <h3>MSc Artificial Intelligence</h3>
+            <p class="edu-school">University of East London</p>
+            <p class="edu-detail">Coursework in Intelligent Systems, Machine Learning, and Big Data Analytics — focused on applied RAG systems, LLM orchestration, and PySpark/Python pipelines.</p>
+          </div>
+          <b>IN PROGRESS</b>
+        </article>
+        <article class="education-item reveal">
+          <span>2022 — 2026</span>
+          <div>
+            <small>UNDERGRADUATE · MINOR IN BIOMEDICAL INSTRUMENTATION</small>
+            <h3>BTech Computer Science Engineering</h3>
+            <p class="edu-school">Ajeenkya D. Y. Patil University</p>
+            <p class="edu-detail">Grade 7.08 · Core coursework in DSA, OOP, DBMS, OS, Networks, and Agile/Scrum SDLC. Co-authored two peer-reviewed papers, registered GoI Copyright LD-20260186376, and co-invented Patent App. No. 202621040374 A.</p>
+          </div>
+          <b>COMPLETED</b>
+        </article>
+      </div>
+
+      <div class="leadership-block reveal">
+        <h3 class="sub-heading">VOLUNTEERING, LEADERSHIP &amp; ACTIVITIES</h3>
+        <div class="leadership-grid">
+          <article class="lead-card">
+            <small>SEP 2026 — PRESENT</small>
+            <h4>Active Campus Volunteer</h4>
+            <p>University of East London</p>
+          </article>
+          <article class="lead-card">
+            <small>AUG 2025 — MAY 2026</small>
+            <h4>Club Service Director &amp; Foundation Chair</h4>
+            <p>Rotaract Club of Ajeenkya D. Y. Patil Group</p>
+          </article>
+          <article class="lead-card">
+            <small>CAMPUS GOVERNANCE</small>
+            <h4>Student Council &amp; Class Rep (2 yrs)</h4>
+            <p>#TECH Fest Event Coordinator (RoboSoccer) · ADYPU</p>
+          </article>
+          <article class="lead-card">
+            <small>COMPETITIONS &amp; CLUBS</small>
+            <h4>Hackathons, Clubs &amp; Sports</h4>
+            <p>SIH 2024 · IIT Bombay Techfest 2023 · Entrepreneurship Club &amp; STACK · Ultimate Frisbee</p>
+          </article>
+        </div>
       </div>
     </section>
 
+    <!-- 08 / CONTACT -->
     <section class="contact-section" id="contact">
       <div class="section-wrap contact-wrap">
-        <div class="section-top reveal"><span>06 / CONTACT</span><i></i><small>START A CONVERSATION</small></div>
+        <div class="section-top reveal"><span>08 / CONTACT</span><i></i><small>START A CONVERSATION</small></div>
         <div class="contact-layout">
-          <div class="contact-copy reveal"><p class="kicker">HAVE A PROJECT OR AN OPPORTUNITY?</p><h2>Let's build<br><span class="gradient-text">something useful.</span></h2><p>I'm happy to connect about AI, data, collaboration and relevant opportunities.</p><a class="email-link" href="mailto:adityathakuruk2026@gmail.com">adityathakuruk2026@gmail.com <span>↗</span></a></div>
+          <div class="contact-copy reveal">
+            <p class="kicker">OPEN TO GRADUATE AI/ML ROLES &amp; COLLABORATIONS</p>
+            <h2>Let's build<br><span class="gradient-text">something useful.</span></h2>
+            <p>Based in London and open to on-site, hybrid, and remote roles across the UK — happy to connect about Generative AI, LLMs, RAG, data engineering, and research collaborations.</p>
+            <div class="contact-direct">
+              <a class="email-link" href="mailto:adityathakuruk2026@gmail.com">adityathakuruk2026@gmail.com <span>↗</span></a>
+              <div class="hero-links contact-socials">
+                <a href="https://www.linkedin.com/in/aditya-thakur-ai" target="_blank" rel="noreferrer">LINKEDIN <span>↗</span></a>
+                <a href="https://github.com/adityasinghthakur09" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
+              </div>
+            </div>
+          </div>
           <form class="contact-form reveal" id="contact-form">
-            <label for="name">YOUR NAME</label><input id="name" name="name" required placeholder="Your name">
-            <label for="email">EMAIL ADDRESS</label><input id="email" name="email" type="email" required placeholder="you@example.com">
-            <label for="subject">SUBJECT</label><input id="subject" name="subject" required placeholder="What's this about?">
-            <label for="message">MESSAGE</label><textarea id="message" name="message" rows="4" required placeholder="Tell me a little about it..."></textarea>
+            <label for="name">YOUR NAME</label>
+            <input id="name" name="name" required placeholder="Your name">
+            <label for="email">EMAIL ADDRESS</label>
+            <input id="email" name="email" type="email" required placeholder="you@example.com">
+            <label for="subject">SUBJECT</label>
+            <input id="subject" name="subject" required placeholder="What's this about?">
+            <label for="message">MESSAGE</label>
+            <textarea id="message" name="message" rows="4" required placeholder="Tell me a little about the role or project..."></textarea>
             <button class="btn btn-primary" type="submit">Prepare email <span>↗</span></button>
           </form>
         </div>
       </div>
     </section>
   </main>
-  <footer class="footer"><a class="logo" href="#home"><span>AT</span><i>.</i></a><p>Designed &amp; built with curiosity. <span>© <span id="year"></span> ADITYA THAKUR</span></p><a href="#home">BACK TO TOP ↑</a></footer>
-  <script src="script.js?v=202611221657"></script>
+
+  <footer class="footer">
+    <a class="logo" href="#home"><span>AT</span><i>.</i></a>
+    <p>Designed &amp; built with curiosity. <span>© <span id="year"></span> ADITYA THAKUR</span></p>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/aditya-thakur-ai" target="_blank" rel="noreferrer">LINKEDIN</a>
+      <a href="https://github.com/adityasinghthakur09" target="_blank" rel="noreferrer">GITHUB</a>
+      <a href="#home">TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js?v=20261222"></script>
 </body>
 </html>
